@@ -1,0 +1,10 @@
+print("#############################")
+print("Register Here")
+print("#############################")
+print()
+name=input("Enter a name: ")
+surname=input("Enter a surname: ")
+print(f"Hello Mr {name[0]}. {surname}")
+
+print(f"{name[-2]}")
+print(f"{name[0 : 4]}")
